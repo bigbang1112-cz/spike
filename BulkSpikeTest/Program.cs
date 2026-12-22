@@ -14,7 +14,7 @@ foreach (var ghostFile in Directory.EnumerateFiles(path, "*.Ghost.Gbx", SearchOp
 {
     try
     {
-        var ghost = GameBox.ParseNode<CGameCtnGhost>(ghostFile);
+        var ghost = Gbx.ParseNode<CGameCtnGhost>(ghostFile);
         var spike = new SpikeTool(ghost);
 
         var spikes = spike.Run();

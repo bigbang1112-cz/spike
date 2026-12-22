@@ -26,7 +26,7 @@ class InputVisualizer
             VisualiseTM2020Inputs(inputData);
         }
 
-        if (ghost.Inputs?.Count > 0)
+        if (!ghost.Inputs.IsDefaultOrEmpty)
         {
             VisualiseTMInputs(ghost.Inputs);
         }

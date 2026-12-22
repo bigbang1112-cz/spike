@@ -9,7 +9,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="GbxToolAPI" Version="1.0.9" />
+		<PackageReference Include="GbxToolAPI" Version="2.0.1" />
 	</ItemGroup>
 
 </Project>
